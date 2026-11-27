@@ -1,0 +1,1 @@
+{"description":"Relay untuk Tiyaa Store — carian katalog live + outfit simpanan pemain Roblox","engines":{"node":">=18"},"main":"catalog-relay.js","name":"tiyaa-relay","scripts":{"start":"node catalog-relay.js"},"version":"1.0.0"}
